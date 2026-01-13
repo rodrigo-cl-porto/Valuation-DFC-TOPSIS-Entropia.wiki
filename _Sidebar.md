@@ -1,7 +1,7 @@
 # [AVALIAÇÃO DE SOCIEDADES ANÔNIMAS BRASILEIRAS: Uma proposta de valuation com Fluxo de Caixa Descontado e ordenação por TOPSIS](Home)
 
 - [RESUMO](Home#resumo)
-- [LISTA DE ABREVIATURAS E SIGLAS](Home#lista-de-abreviaturas-e-siglas)
+- [LISTA DE ABREVIATURAS E SIGLAS](#lista-de-abreviaturas-e-siglas)
 - [DEDICATÓRIA](Home#dedicatória)
 - [AGRADECIMENTOS](Home#agradecimentos)
 - [EPÍGRAFE](Home#epígrafe)
