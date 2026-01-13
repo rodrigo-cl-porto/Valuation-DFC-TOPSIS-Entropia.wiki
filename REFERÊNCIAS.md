@@ -1,0 +1,44 @@
+- ANBIMA. Segurança, rentabilidade e liquidez: entenda o tripé dos investimentos! __Como Investir__, 16 fev 2023. Disponivel em: <https://comoinvestir.anbima.com.br/noticia/seguranca-rentabilidade-e-liquidez-entenda-o-tripe-dos-investimentos/>. Acesso em: 30 nov 2023.
+- B3. B3. __5 milhões de contas de investidores__, 2022. Disponivel em: <https://www.b3.com.br/pt_br/noticias/5-milhoes-de-contas-de-investidores.htm>. Acesso em: 01 jun 2024.
+- B3. Índice Bovespa (Ibovespa B3). __B3__, 2023. Disponivel em: <https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa.htm>. Acesso em: 20 out. 2023.
+- B3. Índice Brasil Amplo BM&FBOVESPA (IBrA B3). __B3__, 2023. Disponivel em: <https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/indice-brasil-amplo-ibra.htm>. Acesso em: 01 dez. 2023.
+- B3. Número de investidores na B3 cresce 34% em renda fixa e 23% em renda variável em 12 meses. __B3__, 5 jun. 2023. Disponivel em: <https://www.b3.com.br/pt_br/noticias/numero-de-investidores-na-b3-cresce-34-em-renda-fixa-e-23-em-renda-variavel-em-12-meses.htm>. Acesso em: 13 out. 2023.
+- BAINHA, J. D. S.; SODRÉ, C. C. D. S. __Fundos de investimento no Brasil: uma análise de desempenhos dos fundos de renda fixa, ações e multimercados de janeiro de 2010 a dezembro de 2019__. Universidade Federal de Santa Catarina. Florianópolis, p. 81. 2022. (<https://repositorio.ufsc.br/handle/123456789/243241>).
+- BANCO DATA. Banco Data. __Banco Data__, 2024. Disponivel em: <https://bancodata.com.br/relatorio/bb/>. Acesso em: 19 Maio 2024.
+- BORFE, I. A.; SCHWERZ, M. B. __Um estudo sobre a rentabilidade dos no Brasil__. Universidade de Cruz Alta. Cruz Alta, p. 27. 2018.
+- BRASIL. Lei 6404/76. __Comissão de Valores Mobiliários__, 1976. Disponivel em: <https://conteudo.cvm.gov.br/legislacao/leis-decretos/lei6404.html>. Acesso em: 16 out. 2023.
+- CAMARGOS, M. A. D.; BARBOSA, F. V. Eficiência informacional do mercado de capitais brasileiro pós-Plano Real: um estudo de eventos dos anúncios de fusões e aquisições. __Revista de Administração__, São Paulo, v. 41, n. 1, p. 43-58, jan-mar. 2006.
+- CAMARGOS, M. A. D.; BARBOSA, F. V. Eficiência informacional do mercado de capitais brasileiro em anúncios de fusões e aquisições. __Production__, v. 25, n. 3, p. 571-584, jul. 2015.
+- CARVALHO, L. F.; GIACHERO, O. S.; RIBEIRO, K. C. D. S. __Uma crítica a Hipótese da Eficiência de Mercado:__ Análise dos casos Ambev e Submarino. \[S.l.\]: \[s.n.\].
+- CHAPMAN, P. _et al._ __CRISP-DM 1.0: Step-by-step data mining guide__. SPSS. \[S.l.\], p. 78. 2000.
+- DAMODARAN, A. __Valuation:__ Como avaliar empresas e escolher as melhores ações. Tradução de Afonso Celso da Cunha Serra. 1ª. ed. Rio de Janeiro: LTC, 2012. p. 220. ISBN 978-85-216-2050-1.
+- DE BONDT, W. F. M.; THALER, R. Does the Stock Market Overreact? __The Journal of Finance__, Dallas, v. 40, n. 3, p. 793–805, jul. 1985.
+- DUARTE, R. D. M. __Análise dos fundos renda fixa e variável no Brasil, período 2007-2017: Um estudo sobre a volatilidade entre fundos agressivos e conservadores__. Universidade de Caxias do Sul. Caxias do Sul, p. 59. 2019. (<https://repositorio.ucs.br/11338/5052>).
+- FAMA, E. F. Efficient Capital Markets: A Review of Theory and Empirical Work. __The Journal of Finance__, Nova York, 25, maio 1970., p. 383-417
+- FILHO, J. C. F. D. A. _et al._ __Finanças Corporativas__. 10ª. ed. Rio de Janeiro: Editora FGV, 2008. p. 152. ISBN 978-85-225-0675-0.
+- FORTI, C. A. B.; PEIXOTO, F. M.; SANTIAGO, W. D. P. Hipótese da eficiância de mercado: um estudo exploratório. __Gestão & Regionalidade__, v. 25, n. 75, p. 45-56, set-dez. 2009.
+- GITMAN, L. J. __Princípios de Adminstração Financeira__. Tradução de Allan Vidigal Hastings. 12. ed. São Paulo: Pearson, 2013. ISBN 978-85-7605-332-3.
+- GRAHAM, B. __O investidor inteligente:__ O guia clássico para ganhar dinheiro na bolsa. Tradução de Lourdes Sette. 1ª. ed. Rio de Janeiro: HarperCollins Brasil, 2016. p. 908. ISBN 978-85-209-2577-5.
+- HEIN, N.; KROENKE, A.; WILHEIM, V. E. Análise Multicritério de Materiais de Construção – sobre o uso da entropia como medida de importância. __Scientia Plena__, v. 9, n. 7, jul. 2013. ISSN 1808-2793. Disponivel em: <https://www.scientiaplena.org.br/sp/article/view/1287>. Acesso em: 08 dez. 2023.
+- HENDGES, M. A.; RODRIGUES, M. R. __Estudo do mercado de ações e sua comparação com investimento em renda fixa__. Fundação Educaional Machado de Assis. Santa Rosa, p. 30. 2021.
+- HWANG, C. L.; YOON, K. Multiple Attribute Decision Making: Methods and Applications. __Lecture Notes in Economics and Mathematical Systems__, Berlin, v. 186, n. 1, p. 58-191, fev. 1981. ISSN 978-3-642-48318-9.
+- KOBORI, J. __Análise Fundamentalista:__ Como obter uma performance superior e consistente no mercado de ações. 2ª. ed. Rio de Janeiro: \[s.n.\], 2018. p. 208. ISBN 978-85-508-0472-9.
+- LIMA, L. A. D. O. Auge e declínio da hipótese dos mercados eficientes. __Brazilian Journal of Political Economy__, 23, out-dez. 2003., p. 531-546
+- LIMA, M. V. A. D. _et al._ Avaliação de micro e pequenas empresas utilizando a metodologia multicritério e o método do fluxo de caixa descontado. __Revista de Ciências da Administração__, v. 12, n. 26, p. 48–71, jan-abr. 2010.
+- MICROSOFT. O que é Power Query? __Microsoft Learn__, 2024. Disponivel em: <https://learn.microsoft.com/pt-br/power-query/power-query-what-is-power-query>. Acesso em: 19 Maio 2024.
+- NETO, A. A.; LIMA, F. G.; ARAÚJO, A. M. P. D. Uma proposta metodológica para o cálculo do custo de capital no Brasil. __Revista de Administração__, São Paulo, v. 43, n. 1, p. 72-83, jan-mar. 2008.
+- PÓVOA, A. __Valuation:__ Como precificar ações. 1ª. ed. São Paulo: Elsevier Brasil, 2012. p. 480. ISBN 978-85-352-5685-7.
+- REIS, T. FCFE: entenda o que é e como funciona o Fluxo de Caixa do Acionista. __Suno__, 5 abr. 2023. Disponivel em: <https://www.suno.com.br/artigos/fcfe/>. Acesso em: 21 out. 2023.
+- RIBEIRO, O. M. __Contabilidade Geral Fácil__. 6ª. ed. São Paulo: Saraiva, 2010. p. 536. ISBN 978-85-02-09191-7.
+- SAATY, T. How to make a decision: the analytic hierarchy process. __European Journal of Operational Research__, v. 24, n. 6, p. 19-43, 1994.
+- SCHERER, D. Índice Beta. __Clube de Finanças__, 16 nov. 2020. Disponivel em: <http://clubedefinancas.com.br/materias/indice-beta/>. Acesso em: 20 out. 2023.
+- SHARPE, W. F. The Sharpe Ratio. __The Journal of Portfolio Management__, v. 21, n. 1, p. 49-58, 1994.
+- SIEGEL, J. J. __Investindo em ações no longo prazo:__ o guia indispensável do investidor no mercado financeiro. Tradução de Beth Honorato. 5ª. ed. Porto Alegre: Bookman, 2015. p. 387. ISBN 978-85-8260-323-9.
+- STATUS INVEST. Dívida Líquida/Patrimônio Líquido. __Status Invest__, 30 set. 2020. Disponivel em: <https://statusinvest.com.br/termos/d/divida-liquida-patrimonio-liquido>. Acesso em: 18 out. 2023.
+- STATUS INVEST. Liquidez Corrente. __Status Invest__, 30 set. 2020. Disponivel em: <https://statusinvest.com.br/termos/l/liquidez-corrente>. Acesso em: 18 out. 2023.
+- STATUS INVEST. Margem Líquida. __Status Invest__, 30 set. 2020. Disponivel em: <https://statusinvest.com.br/termos/m/margem-liquida>. Acesso em: 18 out. 2023.
+- STATUS INVEST. P/VP. __Status Invest__, 30 set. 2020. Disponivel em: <https://statusinvest.com.br/termos/p/p-vp>. Acesso em: 18 out. 2023.
+- STATUS INVEST. ROE. __Status Invest__, 30 set. 2020. Disponivel em: <https://statusinvest.com.br/termos/r/roe>. Acesso em: 18 out. 2023.
+- STATUS INVEST. Dívida Líquida/EBIT. __Status Invest__, 30 mar. 2021. Disponivel em: <https://statusinvest.com.br/termos/d/divida-liquida-ebit>. Acesso em: 18 out. 2023.
+- STATUS INVEST. Dividend Yield. __Status Invest__, 7 abr. 2021. Disponivel em: <https://statusinvest.com.br/termos/d/dividend-yield>. Acesso em: 18 out. 2023.
+- TORO. Quais são as principais e maiores Bolsas de Valores do mundo hoje? __Toro Blog__, 16 jun. 2023. Disponivel em: <https://blog.toroinvestimentos.com.br/bolsa/principais-bolsas-de-valores-do-mundo>. Acesso em: 13 out. 2023.
