@@ -1,6 +1,6 @@
 Nesta seção, será explicado os principais conceitos teóricos por trás da metodologia adotada, de modo que o leitor entenda e acompanhe o raciocínio empregado para o processo de avaliação das empresas proposta neste trabalho.
 
-# **DEMONSTRAÇÕES CONTÁBEIS**
+# DEMONSTRAÇÕES CONTÁBEIS
 
 De acordo com o artigo 176, da Lei 6.404/1976, a Lei das Sociedades por Ações, as demonstrações contábeis, também chamadas de demonstrações financeiras, são relatórios que as sociedades de capital aberto devem elaborar e publicar para informar com clareza sobre a sua posição patrimonial, financeira e o seu desempenho durante o seu exercício social, que geralmente tem duração de um ano.
 
