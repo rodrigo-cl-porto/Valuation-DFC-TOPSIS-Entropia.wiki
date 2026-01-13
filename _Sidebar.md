@@ -4,8 +4,10 @@
 - [LISTA DE ABREVIATURAS E SIGLAS](Home#lista-de-abreviaturas-e-siglas)
 - [DEDICATÓRIA](Home#dedicatória)
 - [AGRADECIMENTOS](Home#agradecimentos)
-- [EPÍGRAFE](#epígrafe)
-- 
+- [EPÍGRAFE](Home#epígrafe)
+- [LISTA DE FIGURAS](Home#lista-de-figuras)
+- [LISTA DE GRÁFICOS](Home#lista-de-gráficos)
+- [LISTA DE TABELAS](Home#lista-de-tabelas)
 
 # Sumário
 
