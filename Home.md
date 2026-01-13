@@ -99,7 +99,7 @@ _Aswath Damodaran_
 
 ## LISTA DE GRÁFICOS
 
-1. [Gráfico 1 – Rentabilidades reais dos ativos no mercado dos EUA,1802-2012](#graphic1)
+1. [Gráfico 1 – Rentabilidades reais dos ativos no mercado dos EUA,1802-2012](INTRODUÇÃO#graphic1)
 1. [Gráfico 2 – Retornos reais máximos e mínimos das ações, renda fixa e tesouro ao longo dos anos](#graphic2)
 1. [Gráfico 3 – Desvio padrão dos retornos reais médios das ações, dos títulos de longo prazo e das letras em vários horizontes de investimento: dados históricos e hipótese do passeio aleatório, 1802-2012](#graphic3)
 1. [Gráfico 4 – Retornos das Carteiras Selecionadas vs Retornos do Ibovespa](#graphic4)
