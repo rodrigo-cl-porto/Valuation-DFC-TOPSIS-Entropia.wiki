@@ -2,6 +2,7 @@
 
 - [RESUMO](Home#resumo)
 - [LISTA DE ABREVIATURAS E SIGLAS](Home##lista-de-abreviaturas-e-siglas)
+- [DEDICATÓRIA](#dedicatória)
 
 # Sumário
 
