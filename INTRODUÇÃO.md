@@ -4,17 +4,18 @@ Dentre os ativos negociados no mercado financeiro, as ações são os que possue
 
 |<span id="graphic1">Gráfico 1</span> – Rentabilidades reais dos ativos no mercado dos EUA, em escala logarítmica, 1802-2012|
 |:---:|
-|![Gráfico 1](graphic1.png)|
+|![Gráfico 1](https://cdn.jsdelivr.net/gh/rodrigo-cl-porto/Valuation-DFC-TOPSIS-Entropia/docs/assets/graphic1.png)|
 |Fonte: Siegel (2015)|
 
 O [Gráfico 1](#graphic1) apresenta, em escala logarítmica, a rentabilidade do conjunto de ativos considerados no estudo de Siegel (2015) e evidencia que as ações auferiram o maior retorno do período, superando notoriamente o crescimento dos outros ativos. Enquanto US$ 1,00 investido em ações em 1802 teria rentabilizado mais de US$ 700 mil, com crescimento médio anual de 6,6% acima da inflação, a segunda maior rentabilidade real seria a da renda fixa, em que US$ 1,00 em 1802 teriam auferido apenas quase US$ 1,8 mil de lucro ao longo de mais de dois séculos, a uma média de 3,6% ao ano. Outro ponto interessante é que a rentabilidade das ações, na escala logarítmica, segue uma notória tendência linear crescente, enquanto no restante dos ativos, tal tendência não foi claramente observada.
 
 Além disso, ainda segundo Siegel (2015, p. 66), as ações são os ativos que apresentam menores riscos para a carteira no longo prazo. O [Gráfico 2](#graphic2) mostra os retornos máximos e mínimos das ações comparadas com os da renda fixa e títulos do Tesouro dos EUA, considerados os mais conservadores. Ao interpretar que o retorno máximo é uma medida de rentabilidade, enquanto o mínimo é uma medida de risco, então se constata que, nos primeiros cinco anos, as ações são mais rentáveis, porém são mais arriscadas que a renda fixa e o Tesouro, indo ao encontro do consenso. Porém, após esse período, elas apresentam em média um retorno mínimo maior do que os outros dois. E após duas décadas, apresenta um retorno mínimo positivo, enquanto os outros dois tipos conservadores permanecem com retorno mínimo negativo.
 
-|<span id="graphic2">Gráfico 2</span> – Retornos reais máximos e mínimos das ações, renda fixa e tesouro ao longo dos anos|
-|:---:|
-|![Gráfico 2](https://cdn.jsdelivr.net/gh/rodrigo-cl-porto/Valuation-DFC-TOPSIS-Entropia/docs/assets/graphic2.png)|
-|Fonte: Siegel (2015)|
+<figure id="graphic2" style="text-align:center">
+    <figcaption>Gráfico 2 – Retornos reais máximos e mínimos das ações, renda fixa e tesouro ao longo dos anos</figcaption>
+    <img src="https://cdn.jsdelivr.net/gh/rodrigo-cl-porto/Valuation-DFC-TOPSIS-Entropia/docs/assets/graphic2.png" />
+    <figcaption>Fonte: Siegel (2015)</figcaption>
+</figure>
 
 Além disso, ao definir que o risco de um ativo pode ser determinado pelo seu desvio-padrão dos retornos reais anuais médios sua série histórica, é possível ver pelo [Gráfico 3](#graphic3) que o desvio padrão do retorno acionário supera o dos títulos públicos e de renda fixa na primeira década. Entretando, o risco acionário se torna menor do que os outros dois após esse período, não condizendo com o risco estimado pela hipótese do passeio aleatório (SIEGEL, 2015).
 
