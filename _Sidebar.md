@@ -1,6 +1,7 @@
 # [AVALIAÇÃO DE SOCIEDADES ANÔNIMAS BRASILEIRAS](Home)
 
 - [RESUMO](Home#resumo)
+- [ABSTRACT](Home#abstract)
 - [LISTA DE ABREVIATURAS E SIGLAS](Home#lista-de-abreviaturas-e-siglas)
 - [DEDICATÓRIA](Home#dedicatória)
 - [AGRADECIMENTOS](Home#agradecimentos)
