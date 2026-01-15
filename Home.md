@@ -16,6 +16,27 @@ Este trabalho tem como objetivo apresentar um método automatizado para avaliar 
 
 **Palavras-chave**: Valuation, Fluxo de Caixa Descontado, TOPSIS, <abbr title="Extract, Transform & Load">ETL</abbr>.
 
+## ABSTRACT
+
+This study aims to present an automated method to evaluate Brazilian
+companies listed on B3 based on the analysis of their balance sheets, income
+statements and cash flow statements. The evaluation process is divided into two
+stages. Firstly, an intrinsic approach is adopted, using the Discounted Cash Flow
+(DCF) method to calculate the initial intrinsic value of the shares. Next, a comparative
+approach is used, in which companies belonging to the same sector are ordered using
+the TOPSIS multi-criteria method, using fundamental indicators as model criteria.
+TOPSIS, in turn, determines a similarity coefficient for each company, which serves as
+a subsidy for calculating the premium or discount in relation to the original intrinsic
+value. This calculation results in the adjusted intrinsic value, which in turn is used to
+estimate the potential for appreciation or devaluation of shares, also known as margin
+of safety, which will be used to select shares with the highest margins in each sector
+to compose the portfolio to be performed in the year. After simulating the performance
+of the portfolios selected by the proposed method, for the period from 2016 to 2023, it
+was observed that they generated more profitability than the Brazilian market index,
+the Ibovespa.
+
+**Keywords**: Valuation, Discounted Cash Flow, TOPSIS, ETL
+
 ## LISTA DE ABREVIATURAS E SIGLAS
 
 - <span id="ahp">**AHP**</span>: *Analytic Hierarchy Process* (Processo de Hierarquia Analítica)
