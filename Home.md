@@ -18,22 +18,7 @@ Este trabalho tem como objetivo apresentar um método automatizado para avaliar 
 
 ## ABSTRACT
 
-This study aims to present an automated method to evaluate Brazilian
-companies listed on B3 based on the analysis of their balance sheets, income
-statements and cash flow statements. The evaluation process is divided into two
-stages. Firstly, an intrinsic approach is adopted, using the Discounted Cash Flow
-(DCF) method to calculate the initial intrinsic value of the shares. Next, a comparative
-approach is used, in which companies belonging to the same sector are ordered using
-the TOPSIS multi-criteria method, using fundamental indicators as model criteria.
-TOPSIS, in turn, determines a similarity coefficient for each company, which serves as
-a subsidy for calculating the premium or discount in relation to the original intrinsic
-value. This calculation results in the adjusted intrinsic value, which in turn is used to
-estimate the potential for appreciation or devaluation of shares, also known as margin
-of safety, which will be used to select shares with the highest margins in each sector
-to compose the portfolio to be performed in the year. After simulating the performance
-of the portfolios selected by the proposed method, for the period from 2016 to 2023, it
-was observed that they generated more profitability than the Brazilian market index,
-the Ibovespa.
+This study aims to present an automated method to evaluate Brazilian companies listed on B3 based on the analysis of their balance sheets, income statements and cash flow statements. The evaluation process is divided into two stages. Firstly, an intrinsic approach is adopted, using the Discounted Cash Flow (DCF) method to calculate the initial intrinsic value of the shares. Next, a comparative approach is used, in which companies belonging to the same sector are ordered using the TOPSIS multi-criteria method, using fundamental indicators as model criteria. TOPSIS, in turn, determines a similarity coefficient for each company, which serves as a subsidy for calculating the premium or discount in relation to the original intrinsic value. This calculation results in the adjusted intrinsic value, which in turn is used to estimate the potential for appreciation or devaluation of shares, also known as margin of safety, which will be used to select shares with the highest margins in each sector to compose the portfolio to be performed in the year. After simulating the performance of the portfolios selected by the proposed method, for the period from 2016 to 2023, it was observed that they generated more profitability than the Brazilian market index, the Ibovespa.
 
 **Keywords**: Valuation, Discounted Cash Flow, <abbr title="Technique for Order of Preference by Similarity to Ideal Solution">TOPSIS</abbr>, <abbr title="Extract, Transform & Load">ETL</abbr>
 
@@ -114,27 +99,27 @@ _Aswath Damodaran_
 
 ## LISTA DE FIGURAS
 
-1. [Figura 1 – Fases do modelo CRISP-DM](#figure1)
-1. [Figura 2 – Tripé do investidor](#figure2)
-1. [Figura 3 – Fluxograma ETL da proposta de _valuation_](#figure3)
+1. [Figura 1 – Fases do modelo CRISP-DM](METODOLOGIA#figure1)
+1. [Figura 2 – Tripé do investidor](METODOLOGIA#figure2)
+1. [Figura 3 – Fluxograma ETL da proposta de _valuation_](METODOLOGIA#figure3)
 
 ## LISTA DE GRÁFICOS
 
 1. [Gráfico 1 – Rentabilidades reais dos ativos no mercado dos EUA,1802-2012](INTRODUÇÃO#graphic1)
-1. [Gráfico 2 – Retornos reais máximos e mínimos das ações, renda fixa e tesouro ao longo dos anos](#graphic2)
-1. [Gráfico 3 – Desvio padrão dos retornos reais médios das ações, dos títulos de longo prazo e das letras em vários horizontes de investimento: dados históricos e hipótese do passeio aleatório, 1802-2012](#graphic3)
-1. [Gráfico 4 – Retornos das Carteiras Selecionadas vs Retornos do Ibovespa](#graphic4)
-1. [Gráfico 5 – Retornos dos modelos vs Retornos do Ibovespa](#graphic5)
+1. [Gráfico 2 – Retornos reais máximos e mínimos das ações, renda fixa e tesouro ao longo dos anos](INTRODUÇÃO#graphic2)
+1. [Gráfico 3 – Desvio padrão dos retornos reais médios das ações, dos títulos de longo prazo e das letras em vários horizontes de investimento: dados históricos e hipótese do passeio aleatório, 1802-2012](INTRODUÇÃO#graphic3)
+1. [Gráfico 4 – Retornos das Carteiras Selecionadas vs Retornos do Ibovespa](METODOLOGIA#graphic4)
+1. [Gráfico 5 – Retornos dos modelos vs Retornos do Ibovespa](ANÁLISE-E-DISCUSSÃO-DOS-RESULTADOS#graphic5)
 
 ## LISTA DE TABELAS
 
-1. [Tabela 1 – Modelo de Balanço Patrimonial](#table1)
-1. [Tabela 2 – Modelo de DRE](#table2)
-1. [Tabela 3 – Modelo de DFC](#table3)
-1. [Tabela 4 – Cálculo do FCFE](#table4)
-1. [Tabela 5 – Objetivos e valores do investidor conservador](#table5)
-1. [Tabela 6 – Conjunto de dados utilizados](#table6)
-1. [Tabela 7 – Indicadores fundamentalistas utilizadas no TOPSIS](#table7)
-1. [Tabela 8 – Definição por parte da função](#table8)
-1. [Tabela 9 – Carteiras Selecionadas (2016 - 2023)](#table9)
-1. [Tabela 10 – Retornos das carteiras dos modelos de backtest](#table10)
+1. [Tabela 1 – Modelo de Balanço Patrimonial](REFERENCIAL-TEÓRICO#table1)
+1. [Tabela 2 – Modelo de DRE](REFERENCIAL-TEÓRICO#table2)
+1. [Tabela 3 – Modelo de DFC](REFERENCIAL-TEÓRICO#table3)
+1. [Tabela 4 – Cálculo do FCFE](REFERENCIAL-TEÓRICO#table4)
+1. [Tabela 5 – Objetivos e valores do investidor conservador](METODOLOGIA#table5)
+1. [Tabela 6 – Conjunto de dados utilizados](METODOLOGIA#table6)
+1. [Tabela 7 – Indicadores fundamentalistas utilizadas no TOPSIS](METODOLOGIA#table7)
+1. [Tabela 8 – Definição por parte da função](METODOLOGIA#table8)
+1. [Tabela 9 – Carteiras Selecionadas (2016 - 2023)](METODOLOGIA#table9)
+1. [Tabela 10 – Retornos das carteiras dos modelos de backtest](ANÁLISE-E-DISCUSSÃO-DOS-RESULTADOS#table10)
