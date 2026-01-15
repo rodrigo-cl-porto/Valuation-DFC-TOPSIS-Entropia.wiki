@@ -4,11 +4,7 @@
 
 **Trabalho de Conclusão de Curso apresentado ao Corpo Docente do Departamento de Engenharia de Produção da Escola de Engenharia da Universidade Federal Fluminense, como parte dos requisitos necessários à obtenção do título de Engenheiro de Produção.**
 
-Autor: Rodrigo Celso de Lima Porto
-
-Orientador: Prof. Dr. Gilson Brito Alves Lima
-
-Coorientador: Prof. Dr. Ricardo Bordeaux Rego
+Escrito por RODRIGO CELSO DE LIMA PORTO
 
 Niterói - RJ
 
